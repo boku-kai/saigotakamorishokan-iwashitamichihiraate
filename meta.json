@@ -1,0 +1,141 @@
+{
+ "id": "w316",
+ "repo": "saigotakamorishokan-iwashitamichihiraate",
+ "repository": "https://github.com/boku-kai/saigotakamorishokan-iwashitamichihiraate",
+ "title": "西郷隆盛書簡 岩下方平宛",
+ "writer": "西郷隆盛",
+ "script": "行書・草書",
+ "era": "幕末・明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/13746574",
+   "title": "西郷隆盛書簡　岩下方平宛",
+   "year": 1866,
+   "source": "https://dl.ndl.go.jp/pid/13746574",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/13746574/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/13746574/images/003.jpg",
+     "thumb": "ndl/13746574/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746574/R0000003",
+     "width": 9448,
+     "height": 3854,
+     "rect": [
+      0,
+      650,
+      3100,
+      2550
+     ]
+    },
+    {
+     "file": "ndl/13746574/images/004.jpg",
+     "thumb": "ndl/13746574/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746574/R0000004",
+     "width": 9448,
+     "height": 3854,
+     "rect": [
+      0,
+      620,
+      9448,
+      2620
+     ]
+    },
+    {
+     "file": "ndl/13746574/images/005.jpg",
+     "thumb": "ndl/13746574/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746574/R0000005",
+     "width": 9448,
+     "height": 3854,
+     "rect": [
+      0,
+      620,
+      9448,
+      2620
+     ]
+    },
+    {
+     "file": "ndl/13746574/images/006.jpg",
+     "thumb": "ndl/13746574/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746574/R0000006",
+     "width": 9448,
+     "height": 3854,
+     "rect": [
+      0,
+      620,
+      9448,
+      2620
+     ]
+    },
+    {
+     "file": "ndl/13746574/images/007.jpg",
+     "thumb": "ndl/13746574/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746574/R0000007",
+     "width": 9448,
+     "height": 3854,
+     "rect": [
+      0,
+      620,
+      9448,
+      2620
+     ]
+    },
+    {
+     "file": "ndl/13746574/images/008.jpg",
+     "thumb": "ndl/13746574/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746574/R0000008",
+     "width": 9448,
+     "height": 3854,
+     "rect": [
+      0,
+      620,
+      9448,
+      2620
+     ]
+    },
+    {
+     "file": "ndl/13746574/images/009.jpg",
+     "thumb": "ndl/13746574/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746574/R0000009",
+     "width": 9448,
+     "height": 3854,
+     "rect": [
+      0,
+      620,
+      9448,
+      2620
+     ]
+    },
+    {
+     "file": "ndl/13746574/images/010.jpg",
+     "thumb": "ndl/13746574/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746574/R0000010",
+     "width": 9448,
+     "height": 3854,
+     "rect": [
+      450,
+      650,
+      8998,
+      2600
+     ]
+    }
+   ]
+  }
+ ]
+}
